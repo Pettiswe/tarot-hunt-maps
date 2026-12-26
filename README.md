@@ -35,3 +35,20 @@ respective licenses.
 
 This repository is intended for development
 and testing of Tarot Hunt.
+## Base Map Style
+
+Based on OpenFreeMap Liberty, derived from
+OSM Liberty and OSM Bright (Mapbox Open Styles).
+
+Map design licenses:
+- CC BY 3.0
+  https://creativecommons.org/licenses/by/3.0/
+- CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+
+Original license information:
+https://github.com/hyperknot/openfreemap/blob/main/LICENSE.md
+https://github.com/openmaptiles/osm-liberty-gl-style/blob/gh-pages/LICENSE.md
+
+Modified for Tarot Hunt with custom pixel art,
+fantasy textures, colors and building designs.
